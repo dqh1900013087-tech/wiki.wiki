@@ -1,3 +1,4 @@
+```bash
 #!/usr/bin/env bash
 set -e
 
@@ -62,3 +63,4 @@ sleep 2
   --hicache-storage-backend-extra-config '{"master_server_address":"127.0.0.1:50193","master_metrics_port":19193,"metadata_server":"P2PHANDSHAKE","protocol":"ascend","global_segment_size":"16gb","local_hostname":"127.0.0.1","extra_backend_tag":"glm52-tp8-single-hicache"}' \
   --enable-cache-report --enable-metrics \
   >"$LOG_DIR/server.log" 2>&1
+```
