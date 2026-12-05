@@ -1,3 +1,4 @@
+```bash
 #!/usr/bin/env bash
 set -e
 
@@ -70,3 +71,4 @@ sleep 2
   --enable-cache-report --nnodes 1 --node-rank 0 --dist-init-addr 127.0.0.1:51183 \
   --host 127.0.0.1 --port 18193 --reasoning-parser deepseek-v4 \
   >"$LOG_DIR/server.log" 2>&1
+```
